@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f8f0ff;
+}
+header {
+    background: #7b2fbf;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+.profile {
+    text-align: center;
+    background: white;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 0 15px #d9b8ff;
+    border: 2px solid #e6c8ff;
+}
+.tagline { color: #7b2fbf; font-weight: bold; }
+.info-box {
+    background: #f8f0ff;
+    display: inline-block;
+    text-align: left;
+    padding: 15px 30px;
+    border-radius: 15px;
+    margin: 15px 0;
+    border: 1px solid #e6c8ff;
+}
+.profile button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ff6ec7;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.interest { padding: 20px; text-align: center; }
+.interest h2 { color: #7b2fbf; }
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.card {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #e6c8ff;
+    border-top: 5px solid #ff6ec7;
+}
+.about {
+    background: white;
+    margin: 20px 30px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    border: 2px solid #e6c8ff;
+}
+.about h2 { color: #7b2fbf; }
+footer {
+    background: #7b2fbf;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
